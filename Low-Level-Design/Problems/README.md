@@ -5,3 +5,5 @@
 - Design Vending Machine
 - Design Chess-game
 - Design LRU CACHE
+- Design a Library Management System
+- Design a Parking Lot System
