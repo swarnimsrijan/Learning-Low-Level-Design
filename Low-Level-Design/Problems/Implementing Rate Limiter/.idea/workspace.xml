@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fc5c7ad7-f600-4ba1-ac7a-9b96d0494b89" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../Customer Issue Resolution System/Implementation/out/production/Implementation/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Customer Issue Resolution System/Implementation/out/production/Implementation/.idea/Implementation.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Customer Issue Resolution System/Implementation/out/production/Implementation/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Customer Issue Resolution System/Implementation/out/production/Implementation/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Customer Issue Resolution System/Implementation/out/production/Implementation/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Customer Issue Resolution System/Implementation/out/production/Implementation/Main.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Customer Issue Resolution System/Implementation/out/production/Implementation/entity/Agent.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Customer Issue Resolution System/Implementation/out/production/Implementation/entity/Issue.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Customer Issue Resolution System/Implementation/out/production/Implementation/enums/IssueStatus.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Customer Issue Resolution System/Implementation/out/production/Implementation/enums/IssueType.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Customer Issue Resolution System/Implementation/out/production/Implementation/repository/AgentRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Customer Issue Resolution System/Implementation/out/production/Implementation/repository/IssueRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Customer Issue Resolution System/Implementation/out/production/Implementation/service/IssueService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Customer Issue Resolution System/Implementation/out/production/Implementation/strategy_assignment/AssignmentStrategy.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Customer Issue Resolution System/Implementation/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Customer Issue Resolution System/Implementation/Main.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "swarnimsrijan"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:swarnimsrijan/System-Design-Playground.git",
+    "accountId": "53bd4154-3b87-4c72-afc8-712be94846a7"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7
+}]]></component>
+  <component name="ProjectId" id="35z7bicAzejxtt3lgSkTD7RhZr1" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "git-widget-placeholder": "fear/rate-limiter-code",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/1142s/Projects/System-Design-Playground/Low-Level-Design/Problems/Implementing Rate Limiter",
+    "settings.editor.selected.configurable": "org.code.icons.tool.settings.CodeAssistSettingsConfigurable"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fc5c7ad7-f600-4ba1-ac7a-9b96d0494b89" name="Changes" comment="" />
+      <created>1764101119303</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764101119303</updated>
+    </task>
+    <servers />
+  </component>
+</project>
